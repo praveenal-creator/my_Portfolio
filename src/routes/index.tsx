@@ -30,7 +30,6 @@ import {
   type LucideIcon,
 } from "lucide-react";
 
-import resumeAsset from "@/assets/Praveena_L_Resume.pdf.asset.json";
 import { contactSubmissionSchema } from "@/lib/contact.schema";
 import { submitContactForm } from "@/lib/contact.functions";
 
@@ -252,7 +251,7 @@ function Portfolio() {
 
               <a
                 className="button button-outline"
-                href={resumeAsset.url}
+                href="/Praveena_L_Resume.pdf"
                 download="Praveena_L_Resume.pdf"
               >
                 Download resume <ArrowDown size={16} aria-hidden="true" />
