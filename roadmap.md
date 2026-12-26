@@ -1,0 +1,2 @@
+- [ ] Build and verify the portfolio sections, navigation, contact form, and responsive presentation.
+- [ ] Connect the supplied resume PDF to the download button and verify it.
