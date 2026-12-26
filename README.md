@@ -61,4 +61,16 @@ Easwari Engineering College, Chennai
 - NPTEL – The Joy of Computing Using Python
 - Infosys Springboard – AI
 - CodeTantra – Data Structures Using C
--
+- MongoDB – RAG
+
+## 📫 Connect With Me
+
+- **Portfolio:** [Live Website](https://my-portfolio-eight-gamma-62.vercel.app)
+- **GitHub:** [@praveenal-creator](https://github.com/praveenal-creator)
+- **LinkedIn:** [Praveena L.](https://linkedin.com/in/praveena-l-479614381)
+- **Email:** praveenalogananthan58@gmail.com
+
+---
+
+⭐ *Always learning, building and growing — one project at a time.*
+
