@@ -8,7 +8,7 @@ I enjoy solving problems, exploring new technologies and turning ideas into mean
 
 ## 🌐 Live Portfolio
 
-🚀 **[Visit My Developer Portfolio](https://my-portfolio-eight-gamma-62.vercel.app)**
+🚀 **[Visit My Developer Portfolio](https://l-praveena.vercel.app)**
 
 ## 💻 Technical Skills
 
